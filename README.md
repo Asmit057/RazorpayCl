@@ -4,7 +4,7 @@ A payment gateway backend modelled on Razorpay, built as a modular monolith with
 
 Banks and payment networks are simulated. This is a learning project and does not move real money.
 
-> Built while following the Razorpay clone course by **Anuj Kumar Sharma (Coding Shuttle)**, who wrote the original code.
+> Built while following the Razorpay clone course by **Coding Shuttle**, which the original code comes from.
 
 ## Features
 
@@ -119,7 +119,7 @@ The defaults in `src/main/resources/application.yaml` match the Docker Compose f
 | Variable | Default | Purpose |
 |---|---|---|
 | `DB_URL` | `jdbc:postgresql://localhost:5432/razorpay-db` | Database URL |
-| `DB_USER` | `anuj` | Database user |
+| `DB_USER` | see `application.yaml` | Database user |
 | `DB_PASS` | `password` | Database password |
 | `REDIS_HOST` | `localhost` | Redis host |
 | `REDIS_PORT` | `6379` | Redis port |
@@ -227,4 +227,4 @@ The refund flow is next. The `Refund` entity and `RefundStatus` enum already exi
 
 ## Credits
 
-Original project and course by **Anuj Kumar Sharma**, [Coding Shuttle](https://www.codingshuttle.com).
+Original project and course by [Coding Shuttle](https://www.codingshuttle.com).
