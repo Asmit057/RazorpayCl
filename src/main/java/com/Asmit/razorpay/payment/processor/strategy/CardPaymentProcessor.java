@@ -2,8 +2,8 @@ package com.Asmit.razorpay.payment.processor.strategy;
 
 import com.Asmit.razorpay.common.util.RandomizerUtil;
 import com.Asmit.razorpay.payment.processor.PaymentProcessor;
-import com.codingshuttle.razorpay.payment.processor.dto.PaymentProcessorRequest;
-import com.codingshuttle.razorpay.payment.processor.dto.PaymentProcessorResponse;
+import com.Asmit.razorpay.payment.processor.dto.PaymentProcessorRequest;
+import com.Asmit.razorpay.payment.processor.dto.PaymentProcessorResponse;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Component;
 

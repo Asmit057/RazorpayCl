@@ -1,10 +1,10 @@
 package com.Asmit.razorpay.merchant.security;
 
 import com.Asmit.razorpay.common.exception.RateLimitException;
-import com.codingshuttle.razorpay.common.ratelimit.RateLimitResult;
+import com.Asmit.razorpay.common.ratelimit.RateLimitResult;
 import com.Asmit.razorpay.common.ratelimit.RateLimiter;
 import com.Asmit.razorpay.merchant.cache.ApiKeyCache;
-import com.codingshuttle.razorpay.merchant.cache.ApiKeyCacheEntry;
+import com.Asmit.razorpay.merchant.cache.ApiKeyCacheEntry;
 import com.Asmit.razorpay.merchant.entity.ApiKey;
 import com.Asmit.razorpay.merchant.repository.ApiKeyRepository;
 import jakarta.servlet.FilterChain;

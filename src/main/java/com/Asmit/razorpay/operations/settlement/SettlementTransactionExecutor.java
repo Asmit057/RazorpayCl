@@ -1,6 +1,6 @@
 package com.Asmit.razorpay.operations.settlement;
 
-import com.codingshuttle.razorpay.common.dto.SettlementBankDetails;
+import com.Asmit.razorpay.common.dto.SettlementBankDetails;
 import com.Asmit.razorpay.common.entity.Money;
 import com.Asmit.razorpay.common.enums.EventAggregateType;
 import com.Asmit.razorpay.common.enums.SettlementStatus;
@@ -11,7 +11,7 @@ import com.Asmit.razorpay.operations.entity.SettlementPayment;
 import com.Asmit.razorpay.operations.entity.SettlementPaymentId;
 import com.Asmit.razorpay.operations.repository.SettlementPaymentRepository;
 import com.Asmit.razorpay.operations.repository.SettlementRepository;
-import com.codingshuttle.razorpay.operations.settlement.dto.BankTransferResult;
+import com.Asmit.razorpay.operations.settlement.dto.BankTransferResult;
 import com.Asmit.razorpay.payment.api.PaymentLookupService;
 import com.Asmit.razorpay.payment.entity.Payment;
 import com.Asmit.razorpay.payment.outbox.OutboxEventPublisher;

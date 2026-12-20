@@ -1,6 +1,6 @@
 package com.Asmit.razorpay.payment.repository;
 
-import com.codingshuttle.razorpay.payment.dto.response.OrderResponse;
+import com.Asmit.razorpay.payment.dto.response.OrderResponse;
 import com.Asmit.razorpay.payment.entity.OrderRecord;
 import jakarta.persistence.LockModeType;
 import jakarta.validation.constraints.NotNull;

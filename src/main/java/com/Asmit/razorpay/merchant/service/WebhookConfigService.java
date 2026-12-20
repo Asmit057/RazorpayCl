@@ -1,7 +1,7 @@
 package com.Asmit.razorpay.merchant.service;
 
-import com.codingshuttle.razorpay.merchant.dto.request.UpdateWebhookConfigRequest;
-import com.codingshuttle.razorpay.merchant.dto.response.WebhookConfigResponse;
+import com.Asmit.razorpay.merchant.dto.request.UpdateWebhookConfigRequest;
+import com.Asmit.razorpay.merchant.dto.response.WebhookConfigResponse;
 
 import java.util.List;
 import java.util.UUID;

@@ -1,7 +1,7 @@
 package com.Asmit.razorpay.merchant.mapper;
 
-import com.codingshuttle.razorpay.merchant.dto.response.ApiKeyCreateResponse;
-import com.codingshuttle.razorpay.merchant.dto.response.ApiKeyResponse;
+import com.Asmit.razorpay.merchant.dto.response.ApiKeyCreateResponse;
+import com.Asmit.razorpay.merchant.dto.response.ApiKeyResponse;
 import com.Asmit.razorpay.merchant.entity.ApiKey;
 import org.mapstruct.Mapper;
 import org.mapstruct.MappingConstants;

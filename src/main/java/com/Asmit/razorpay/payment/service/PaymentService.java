@@ -1,7 +1,7 @@
 package com.Asmit.razorpay.payment.service;
 
-import com.codingshuttle.razorpay.payment.dto.request.PaymentInitRequest;
-import com.codingshuttle.razorpay.payment.dto.response.PaymentResponse;
+import com.Asmit.razorpay.payment.dto.request.PaymentInitRequest;
+import com.Asmit.razorpay.payment.dto.response.PaymentResponse;
 import org.jspecify.annotations.Nullable;
 
 import java.util.UUID;

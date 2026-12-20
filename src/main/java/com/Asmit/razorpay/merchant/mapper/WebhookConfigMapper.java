@@ -1,6 +1,6 @@
 package com.Asmit.razorpay.merchant.mapper;
 
-import com.codingshuttle.razorpay.merchant.dto.response.WebhookConfigResponse;
+import com.Asmit.razorpay.merchant.dto.response.WebhookConfigResponse;
 import com.Asmit.razorpay.merchant.entity.MerchantWebhookConfig;
 import org.mapstruct.Mapper;
 import org.mapstruct.Mapping;

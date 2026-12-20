@@ -1,6 +1,6 @@
 package com.Asmit.razorpay.operations.webhook;
 
-import com.codingshuttle.razorpay.common.dto.WebhookTarget;
+import com.Asmit.razorpay.common.dto.WebhookTarget;
 import com.Asmit.razorpay.common.enums.WebhookEventStatus;
 import com.Asmit.razorpay.common.util.SignerUtil;
 import com.Asmit.razorpay.merchant.api.MerchantLookupService;

@@ -1,6 +1,6 @@
 package com.Asmit.razorpay.payment.mapper;
 
-import com.codingshuttle.razorpay.payment.dto.response.PaymentResponse;
+import com.Asmit.razorpay.payment.dto.response.PaymentResponse;
 import com.Asmit.razorpay.payment.entity.Payment;
 import org.mapstruct.Mapper;
 import org.mapstruct.Mapping;

@@ -3,7 +3,7 @@ package com.Asmit.razorpay.payment.entity;
 import com.Asmit.razorpay.common.entity.BaseEntity;
 import com.Asmit.razorpay.common.enums.EventAggregateType;
 import com.Asmit.razorpay.common.enums.OutboxStatus;
-import com.codingshuttle.razorpay.payment.gateway.dto.PaymentResult;
+import com.Asmit.razorpay.payment.gateway.dto.PaymentResult;
 import jakarta.persistence.*;
 import org.hibernate.annotations.JdbcTypeCode;
 import org.hibernate.type.SqlTypes;

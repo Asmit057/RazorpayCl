@@ -1,4 +1,4 @@
-package com.codingshuttle.razorpay.merchant.dto.request;
+package com.Asmit.razorpay.merchant.dto.request;
 
 import com.Asmit.razorpay.common.enums.Environment;
 

@@ -2,7 +2,7 @@ package com.Asmit.razorpay.operations.settlement;
 
 import com.Asmit.razorpay.common.entity.Money;
 import com.Asmit.razorpay.common.util.RandomizerUtil;
-import com.codingshuttle.razorpay.operations.settlement.dto.BankTransferResult;
+import com.Asmit.razorpay.operations.settlement.dto.BankTransferResult;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Component;
 

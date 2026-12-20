@@ -1,4 +1,4 @@
-package com.codingshuttle.razorpay.payment.dto.request;
+package com.Asmit.razorpay.payment.dto.request;
 
 import com.Asmit.razorpay.common.enums.PaymentMethod;
 import jakarta.validation.constraints.NotNull;

@@ -1,4 +1,4 @@
-package com.codingshuttle.razorpay.merchant.cache;
+package com.Asmit.razorpay.merchant.cache;
 
 import com.Asmit.razorpay.common.enums.Environment;
 

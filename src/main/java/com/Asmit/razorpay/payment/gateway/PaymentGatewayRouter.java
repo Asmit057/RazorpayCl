@@ -1,8 +1,8 @@
 package com.Asmit.razorpay.payment.gateway;
 
 import com.Asmit.razorpay.common.enums.PaymentMethod;
-import com.codingshuttle.razorpay.payment.gateway.dto.PaymentRequest;
-import com.codingshuttle.razorpay.payment.gateway.dto.PaymentResult;
+import com.Asmit.razorpay.payment.gateway.dto.PaymentRequest;
+import com.Asmit.razorpay.payment.gateway.dto.PaymentResult;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Component;
 

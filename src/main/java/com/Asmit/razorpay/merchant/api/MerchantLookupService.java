@@ -1,7 +1,7 @@
 package com.Asmit.razorpay.merchant.api;
 
-import com.codingshuttle.razorpay.common.dto.SettlementBankDetails;
-import com.codingshuttle.razorpay.common.dto.WebhookTarget;
+import com.Asmit.razorpay.common.dto.SettlementBankDetails;
+import com.Asmit.razorpay.common.dto.WebhookTarget;
 
 import java.util.List;
 import java.util.UUID;

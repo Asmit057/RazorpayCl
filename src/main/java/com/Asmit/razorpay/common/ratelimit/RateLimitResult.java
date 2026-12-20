@@ -1,4 +1,4 @@
-package com.codingshuttle.razorpay.common.ratelimit;
+package com.Asmit.razorpay.common.ratelimit;
 
 public record RateLimitResult(boolean isAllowed, int remaining, int retryAfterSeconds) {
 

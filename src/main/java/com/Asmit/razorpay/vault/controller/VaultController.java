@@ -1,8 +1,8 @@
 package com.Asmit.razorpay.vault.controller;
 
 import com.Asmit.razorpay.merchant.security.MerchantContext;
-import com.codingshuttle.razorpay.vault.dto.request.TokenizeRequest;
-import com.codingshuttle.razorpay.vault.dto.response.TokenizeResponse;
+import com.Asmit.razorpay.vault.dto.request.TokenizeRequest;
+import com.Asmit.razorpay.vault.dto.response.TokenizeResponse;
 import com.Asmit.razorpay.vault.service.VaultService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;

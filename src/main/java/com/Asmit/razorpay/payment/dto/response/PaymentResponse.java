@@ -1,4 +1,4 @@
-package com.codingshuttle.razorpay.payment.dto.response;
+package com.Asmit.razorpay.payment.dto.response;
 
 import com.Asmit.razorpay.common.entity.Money;
 import com.Asmit.razorpay.common.enums.PaymentMethod;

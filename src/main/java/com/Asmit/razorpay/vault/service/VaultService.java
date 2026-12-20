@@ -1,9 +1,9 @@
 package com.Asmit.razorpay.vault.service;
 
 import com.Asmit.razorpay.common.entity.Money;
-import com.codingshuttle.razorpay.payment.processor.dto.PaymentProcessorResponse;
-import com.codingshuttle.razorpay.vault.dto.request.TokenizeRequest;
-import com.codingshuttle.razorpay.vault.dto.response.TokenizeResponse;
+import com.Asmit.razorpay.payment.processor.dto.PaymentProcessorResponse;
+import com.Asmit.razorpay.vault.dto.request.TokenizeRequest;
+import com.Asmit.razorpay.vault.dto.response.TokenizeResponse;
 import org.jspecify.annotations.Nullable;
 
 import java.util.Map;

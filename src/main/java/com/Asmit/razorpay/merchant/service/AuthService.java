@@ -1,9 +1,9 @@
 package com.Asmit.razorpay.merchant.service;
 
-import com.codingshuttle.razorpay.merchant.dto.request.LoginRequest;
-import com.codingshuttle.razorpay.merchant.dto.request.MerchantSignupRequest;
-import com.codingshuttle.razorpay.merchant.dto.response.LoginResponse;
-import com.codingshuttle.razorpay.merchant.dto.response.MerchantResponse;
+import com.Asmit.razorpay.merchant.dto.request.LoginRequest;
+import com.Asmit.razorpay.merchant.dto.request.MerchantSignupRequest;
+import com.Asmit.razorpay.merchant.dto.response.LoginResponse;
+import com.Asmit.razorpay.merchant.dto.response.MerchantResponse;
 import jakarta.validation.Valid;
 import org.jspecify.annotations.Nullable;
 

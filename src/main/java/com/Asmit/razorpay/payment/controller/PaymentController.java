@@ -1,8 +1,8 @@
 package com.Asmit.razorpay.payment.controller;
 
 import com.Asmit.razorpay.merchant.security.MerchantContext;
-import com.codingshuttle.razorpay.payment.dto.request.PaymentInitRequest;
-import com.codingshuttle.razorpay.payment.dto.response.PaymentResponse;
+import com.Asmit.razorpay.payment.dto.request.PaymentInitRequest;
+import com.Asmit.razorpay.payment.dto.response.PaymentResponse;
 import com.Asmit.razorpay.payment.service.PaymentService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;

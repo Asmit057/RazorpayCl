@@ -1,3 +1,3 @@
-package com.codingshuttle.razorpay.operations.settlement.dto;
+package com.Asmit.razorpay.operations.settlement.dto;
 
 public record BankTransferResult(String registrationRef) { }

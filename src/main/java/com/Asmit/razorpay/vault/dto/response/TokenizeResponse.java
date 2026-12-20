@@ -1,4 +1,4 @@
-package com.codingshuttle.razorpay.vault.dto.response;
+package com.Asmit.razorpay.vault.dto.response;
 
 import com.Asmit.razorpay.common.enums.CardBrand;
 

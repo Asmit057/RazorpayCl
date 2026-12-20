@@ -4,8 +4,6 @@ A payment gateway backend modelled on Razorpay, built as a modular monolith with
 
 Banks and payment networks are simulated. This is a learning project and does not move real money.
 
-> Built while following the Razorpay clone course by **Coding Shuttle**, which the original code comes from.
-
 ## Features
 
 - **Merchant accounts:** signup and login with JWT, and BCrypt-hashed passwords
@@ -225,6 +223,3 @@ The refund flow is next. The `Refund` entity and `RefundStatus` enum already exi
   - `POST /v1/payments/{paymentId}/refund`
   - `GET /v1/payments/refunds/{refundId}`
 
-## Credits
-
-Original project and course by [Coding Shuttle](https://www.codingshuttle.com).

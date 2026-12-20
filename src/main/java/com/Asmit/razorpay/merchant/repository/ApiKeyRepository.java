@@ -1,6 +1,6 @@
 package com.Asmit.razorpay.merchant.repository;
 
-import com.codingshuttle.razorpay.merchant.dto.response.ApiKeyResponse;
+import com.Asmit.razorpay.merchant.dto.response.ApiKeyResponse;
 import com.Asmit.razorpay.merchant.entity.ApiKey;
 import org.springframework.data.jpa.repository.JpaRepository;
 

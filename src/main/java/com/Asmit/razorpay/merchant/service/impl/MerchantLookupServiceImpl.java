@@ -1,7 +1,7 @@
 package com.Asmit.razorpay.merchant.service.impl;
 
-import com.codingshuttle.razorpay.common.dto.SettlementBankDetails;
-import com.codingshuttle.razorpay.common.dto.WebhookTarget;
+import com.Asmit.razorpay.common.dto.SettlementBankDetails;
+import com.Asmit.razorpay.common.dto.WebhookTarget;
 import com.Asmit.razorpay.common.enums.MerchantStatus;
 import com.Asmit.razorpay.common.exception.ResourceNotFoundException;
 import com.Asmit.razorpay.merchant.api.MerchantLookupService;

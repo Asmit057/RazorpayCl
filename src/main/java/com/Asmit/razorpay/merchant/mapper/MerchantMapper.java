@@ -1,7 +1,7 @@
 package com.Asmit.razorpay.merchant.mapper;
 
-import com.codingshuttle.razorpay.merchant.dto.request.MerchantSignupRequest;
-import com.codingshuttle.razorpay.merchant.dto.response.MerchantResponse;
+import com.Asmit.razorpay.merchant.dto.request.MerchantSignupRequest;
+import com.Asmit.razorpay.merchant.dto.response.MerchantResponse;
 import com.Asmit.razorpay.merchant.entity.Merchant;
 import org.mapstruct.Mapper;
 import org.mapstruct.MappingConstants;
